@@ -29,5 +29,6 @@ The failed-logon threshold initially returned two candidates, which showed that 
 3. Investigate activity performed by `alex` after the successful logon and search for the same source across other accounts.
 4. Block or monitor the source according to organizational policy and validate recovery before restoring normal access.
 
-##Summary
+## Summary
 This investigation demonstrates SIEM ingestion, SPL searching, threshold detection, event correlation, false-positive analysis, dashboard creation, and incident reporting.
+<img width="990" height="753" alt="Screenshot 2026-12-02 112452" src="https://github.com/user-attachments/assets/2949f5b9-ee53-43a5-bd50-c3d957759754" />
